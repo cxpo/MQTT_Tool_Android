@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 协议选项 -->
+    <string-array name="protocol_arrays">
+        <item>tcp://</item>
+        <item>ssl://</item>
+        <item>ws://</item>
+        <item>wss://</item>
+    </string-array>
+    
+    <!-- QoS 选项 -->
+    <string-array name="qos_arrays">
+        <item>0 - 最多一次</item>
+        <item>1 - 至少一次</item>
+        <item>2 - 仅一次</item>
+    </string-array>
+    
+    <!-- 消息格式选项 -->
+    <string-array name="message_format_arrays">
+        <item>文本</item>
+        <item>十六进制</item>
+        <item>Base64</item>
+    </string-array>
+    
+    <!-- 日志级别选项 -->
+    <string-array name="log_level_arrays">
+        <item>DEBUG</item>
+        <item>INFO</item>
+        <item>WARN</item>
+        <item>ERROR</item>
+    </string-array>
+</resources>

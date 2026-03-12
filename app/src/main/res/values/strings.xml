@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">MQTT 调试工具</string>
+    
+    <!-- 导航 -->
+    <string name="nav_connection">连接</string>
+    <string name="nav_subscription">订阅</string>
+    <string name="nav_publish">发布</string>
+    <string name="nav_messages">消息</string>
+    <string name="nav_settings">设置</string>
+    
+    <!-- 连接页面 -->
+    <string name="connection_name_hint">连接名称</string>
+    <string name="broker_address_hint">Broker 地址</string>
+    <string name="port_hint">端口</string>
+    <string name="client_id_hint">客户端 ID</string>
+    <string name="username_hint">用户名 (可选)</string>
+    <string name="password_hint">密码 (可选)</string>
+    <string name="clean_session">清除会话</string>
+    <string name="auto_reconnect">自动重连</string>
+    <string name="timeout_hint">超时时间 (秒)</string>
+    <string name="protocol_label">协议</string>
+    <string name="save_connection">保存配置</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="connecting">连接中...</string>
+    <string name="connected">已连接</string>
+    <string name="disconnected">未连接</string>
+    
+    <!-- 订阅页面 -->
+    <string name="topic_hint">主题</string>
+    <string name="qos_label">QoS</string>
+    <string name="subscribe">订阅</string>
+    <string name="unsubscribe">取消订阅</string>
+    <string name="subscribed_topics">已订阅主题</string>
+    <string name="no_subscriptions">暂无订阅</string>
+    
+    <!-- 发布页面 -->
+    <string name="publish_topic_hint">发布主题</string>
+    <string name="message_content_hint">消息内容</string>
+    <string name="retain">保留</string>
+    <string name="publish">发布</string>
+    <string name="message_format">消息格式</string>
+    
+    <!-- 消息页面 -->
+    <string name="received_messages">接收的消息</string>
+    <string name="sent_messages">发送的消息</string>
+    <string name="clear_messages">清空消息</string>
+    <string name="filter_hint">过滤关键字</string>
+    <string name="no_messages">暂无消息</string>
+    <string name="direction_sent">发送</string>
+    <string name="direction_received">接收</string>
+    
+    <!-- 设置页面 -->
+    <string name="settings">设置</string>
+    <string name="log_level">日志级别</string>
+    <string name="message_display">消息显示</string>
+    <string name="auto_scroll">自动滚动</string>
+    <string name="max_messages">最大消息数</string>
+    
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="success">成功</string>
+    <string name="failed">失败</string>
+    
+    <!-- 提示和错误 -->
+    <string name="please_enter_topic">请输入主题</string>
+    <string name="please_enter_message">请输入消息内容</string>
+    <string name="please_connect_first">请先连接到 MQTT Broker</string>
+    <string name="connection_saved">连接配置已保存</string>
+    <string name="subscription_added">订阅已添加</string>
+    <string name="message_published">消息已发布</string>
+</resources>
